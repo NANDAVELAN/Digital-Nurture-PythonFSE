@@ -12,6 +12,10 @@ hod_name VARCHAR(100),
 budget DECIMAL(12,2)
 );
 
+<img width="622" height="241" alt="image" src="https://github.com/user-attachments/assets/bbec860e-0f8d-42d7-8a80-66a7ac2b788a" />
+
+
+
 -- Step 2: Create students table
 create table students(
 student_id INT PRIMARY KEY AUTO_INCREMENT,
@@ -25,6 +29,9 @@ REFERENCES departments(department_id),
 enrollment_year INT
 );
 
+<img width="687" height="293" alt="image" src="https://github.com/user-attachments/assets/0b624c6f-0e00-4d5d-ba6f-d01ea7aae32e" />
+
+
 -- Step 3: Create students table
 create table courses(
 course_id INT PRIMARY KEY AUTO_INCREMENT,
@@ -35,6 +42,8 @@ department_id INT,
 FOREIGN KEY (department_id)
 REFERENCES departments (department_id)
 );
+
+<img width="710" height="262" alt="image" src="https://github.com/user-attachments/assets/55c86557-871b-4c41-acdb-9c42be670324" />
 
 -- Step 4: Create enrollments table
 create table enrollments(
@@ -50,6 +59,9 @@ FOREIGN KEY (course_id)
 REFERENCES courses (course_id)
 );
 
+<img width="763" height="263" alt="image" src="https://github.com/user-attachments/assets/0a50618d-f169-42dc-9625-e7e6df95e506" />
+
+
 -- Step 5: Create professors table
 create table professors(
 professor_id INT PRIMARY KEY AUTO_INCREMENT,
@@ -61,6 +73,9 @@ salary DECIMAL(10,2),
 FOREIGN KEY (department_id)
 REFERENCES departments (department_id) 
 );
+
+<img width="691" height="250" alt="image" src="https://github.com/user-attachments/assets/69eec0f2-9ca0-43dc-a437-8a4e3972fcc4" />
+
 
 -- Sample data for all tables
 
@@ -152,6 +167,8 @@ ALTER TABLE students
 DROP COLUMN phone_number;
 
 -- Verify using INFORMATION_SCHEMA
+
+
 
 -- Confirm phone_number is GONE from students:
 SELECT COLUMN_NAME, DATA_TYPE 
